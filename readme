@@ -1,0 +1,130 @@
+# Task Management List
+
+## About the Project
+
+Task Management List is a simple Python project used to manage daily tasks.
+
+This project allows the user to add, update, delete, and view tasks using a simple menu.
+
+## Features
+
+* Add a new task
+* Update an existing task
+* Delete a task
+* View all tasks
+* Handles invalid input
+* Shows a message when there are no tasks
+* Simple menu-driven program
+
+## How It Works
+
+When the program starts, the user enters the number of tasks they want to add.
+
+After adding the initial tasks, the user gets the following menu:
+
+```text
+1 : Add
+2 : Update
+3 : Delete
+4 : View
+5 : Exit
+```
+
+The user can select any option according to their requirement.
+
+## Python Concepts Used
+
+This project helped me practice:
+
+* Lists
+* `for` loop
+* `while` loop
+* `if-elif-else`
+* Functions
+* User input
+* List methods
+* `len()`
+* `try-except`
+* `break`
+* `continue`
+* Basic CRUD operations
+
+## CRUD Operations
+
+CRUD means:
+
+* **Create** → Add a new task
+* **Read** → View tasks
+* **Update** → Update an existing task
+* **Delete** → Delete a task
+
+## Example
+
+```text
+------WELCOME TO TASKS MANAGEMENT LIST------
+
+Enter How Many Tasks you want to do : 3
+
+Enter Task : Study Python
+Enter Task : Practice SQL
+Enter Task : Complete Assignment
+
+Choose
+1 : Add
+2 : Update
+3 : Delete
+4 : View
+5 : Exit
+
+Enter Your Choice : 4
+
+Today's All Tasks!
+1 : Study Python
+2 : Practice SQL
+3 : Complete Assignment
+```
+
+## Error Handling
+
+The project uses `try-except` to handle invalid integer input.
+
+For example, if the user enters:
+
+```text
+Enter Your Choice : abc
+```
+
+The program displays:
+
+```text
+Please enter a valid choice
+```
+
+and asks for the choice again.
+
+## Objective
+
+The main objective of this project is to improve Python programming fundamentals by building a simple real-world task management application.
+
+## Future Improvements
+
+In future, I can add:
+
+* Task number based update and delete
+* Mark task as completed
+* Save tasks using file handling
+* Task priority
+* Task deadline
+* Search task
+
+## Technologies Used
+
+* Python
+
+## Project Level
+
+**Beginner Python Project**
+
+## Author
+
+Shreyash Lavhale

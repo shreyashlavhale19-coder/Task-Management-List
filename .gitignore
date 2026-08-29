@@ -1,0 +1,5 @@
+__pycache__/  # Python ne automatically tayar kelela temporary folder GitHub var upload hou naye 
+*.pyc         # Python chaya compiled temporary files GitHub var upload hou naye
+
+
+
