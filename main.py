@@ -7,13 +7,19 @@ print("------WELLCOME TO TASKS MANAGMENT LIST------")
 task_list=[]
 no_of_tasks=int(input("Enter How Many Tasks you want to do : "))
 for i in range(no_of_tasks):
+     
     task=input("Enter  Task : ")
     task_list.append(task)
+      
 print("Todays Tasks : ",task_list)
 
 print("Choose \n1 : Add\n2 : Update\n3 : Delete\n4 : View\n5 : Exit")
 while(True):
-    a = int(input("Enter Your Choose : "))
+    try : 
+     a = int(input("Enter Your Choose : "))
+    except ValueError :
+        print("Please enter Intiger value only ")
+        continue
     if(a==1):
         new_task=input("Enter Task : ")
         task_list.append(new_task)
